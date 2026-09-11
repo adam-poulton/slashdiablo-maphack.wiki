@@ -12,6 +12,11 @@ The pages originated in the
 [planqi wiki](https://github.com/planqi/slashdiablo-maphack/wiki) and were
 imported with their history. Pages covering features added after 1.9.9 are new.
 
+## Installing
+
+* [Installation](Installation) - what a release contains, where the files
+  go, how to update and how to check which version is loaded
+
 ## BH Configuration
 
 As of BH 1.9.9, there are two configuration files associated with BH. They are:
@@ -33,6 +38,10 @@ Here are some guides to creating your own configuration files:
   variables you can display
 * [Run Tracker](Run-Tracker) — recording each run's statistics and drops to a
   file
+* [Codex](Codex) — the in-game reference window, its Runewords,
+  Uniques, Sets and Recipes tabs and the chat commands that open them
+* [Chat Commands](Chat-Commands) - every command BH answers, and why
+  the game's own list does not mention them
 
 ### Reference tables
 
